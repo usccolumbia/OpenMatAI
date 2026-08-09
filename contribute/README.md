@@ -4,6 +4,8 @@ OpenMatAI organizes metadata and community processes for open-source AI-material
 
 ## Choose a guide
 
+MaterialsAtlas entry points: [Open Resources](https://materialsatlas.org/research/open-resources), [Open Problems](https://materialsatlas.org/research/open-problems), and [Benchmark Competitions](https://materialsatlas.org/competitions?category=benchmarks).
+
 - [Datasets](datasets.md)
 - [Models](models.md)
 - [Algorithms and software](algorithms.md)

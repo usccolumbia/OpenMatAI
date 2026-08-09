@@ -1,5 +1,7 @@
 # Review, quality, and resource status
 
+MaterialsAtlas entry points: [Open Resources](https://materialsatlas.org/research/open-resources) for submitted resources and [Benchmark Competitions](https://materialsatlas.org/competitions?category=benchmarks) for assessed methods.
+
 OpenMatAI uses proportional review. Public metadata and links are generally low risk; executable artifacts and agent-invoked actions require stronger checks.
 
 ## Review stages

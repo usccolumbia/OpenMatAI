@@ -1,5 +1,7 @@
 # Web APIs and MCP-compatible agent access
 
+MaterialsAtlas entry point: [Open Resources](https://materialsatlas.org/research/open-resources).
+
 OpenMatAI supports machine-readable access so developers and controlled AI agents can discover and use materials resources without a custom integration for every project.
 
 ## Web API records

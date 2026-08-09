@@ -47,6 +47,8 @@ MaterialsAtlas itself is a hosted platform and is not being represented as open-
 4. Open an issue or pull request with the contribution. Do not upload material that you do not have permission to share.
 5. Respond to reviewer questions and update the record when the upstream resource changes.
 
+MaterialsAtlas entry points: [Open Resources](https://materialsatlas.org/research/open-resources), [Open Problems](https://materialsatlas.org/research/open-problems), and [Benchmark Competitions](https://materialsatlas.org/competitions?category=benchmarks).
+
 ## Community standards
 
 Contributions should be attributable, reproducible where practical, scientifically interpretable, and clear about limitations. Resource records must distinguish verified facts from contributor claims. Performance results should identify data splits, units, computational settings, uncertainty, and intended use. Higher-risk executable resources require additional dependency, security, and isolation information.

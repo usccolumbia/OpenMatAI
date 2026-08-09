@@ -1,5 +1,7 @@
 # Contributing an algorithm or software package
 
+MaterialsAtlas entry points: [Open Resources](https://materialsatlas.org/research/open-resources) for resource records and [Open Problems](https://materialsatlas.org/research/open-problems) for community-defined AI-materials needs.
+
 Algorithms include featurizers, graph and geometric models, structure-generation methods, optimizers, simulation codes, analysis tools, and libraries.
 
 ## Required metadata
