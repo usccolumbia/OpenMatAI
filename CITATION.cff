@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use the OpenMatAI ecosystem documentation or MaterialsAtlas.org, please cite the MaterialsAtlas publication."
+type: software
+title: "OpenMatAI: Open-source AI-Materials Ecosystem"
+authors:
+  - family-names: Hu
+    given-names: Jianjun
+    affiliation: University of South Carolina
+  - family-names: Hu
+    given-names: Ming
+    affiliation: University of South Carolina
+  - family-names: Wolverton
+    given-names: Chris
+    affiliation: Northwestern University
+repository-code: "https://github.com/usccolumbia/OpenMatAI"
+url: "https://materialsatlas.org/"
+license: GPL-3.0-only
+references:
+  - type: article
+    authors:
+      - family-names: Hu
+        given-names: Jianjun
+    title: "MaterialsAtlas.org: a materials informatics web app platform for materials discovery and survey of state-of-the-art"
+    journal: "npj Computational Materials"
+    year: 2022
+    volume: 8
+    article: 65
+    doi: "10.1038/s41524-022-00750-6"
