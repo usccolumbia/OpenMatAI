@@ -20,7 +20,7 @@ The initial repository is deliberately lightweight. It does not copy or redistri
 
 [MaterialsAtlas.org](https://materialsatlas.org/) is the operational materials-informatics platform associated with this effort. It provides ready-to-use applications and pipelines, resource discovery, challenges, open problems, research exchange, and community-facing tools for translating open research products into usable materials workflows.
 
-MaterialsAtlas itself is a hosted platform and is not being represented as open-source software by this repository. OpenMatAI is the openly licensed ecosystem-content and community-coordination layer around external open-source materials-AI products.
+MaterialsAtlas itself is a hosted platform.  OpenMatAI is the openly licensed ecosystem-content and community-coordination layer around external open-source materials-AI products.
 
 | Layer | Role |
 | --- | --- |
