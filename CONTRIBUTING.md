@@ -11,6 +11,8 @@ Thank you for helping build a trustworthy AI-materials ecosystem. Contributions 
 
 ## Contribution paths
 
+Use the corresponding MaterialsAtlas entry point when available: [Open Resources](https://materialsatlas.org/research/open-resources) for resource records, [Open Problems](https://materialsatlas.org/research/open-problems) for community-defined research needs, and [Benchmark Competitions](https://materialsatlas.org/competitions?category=benchmarks) for assessments and challenges.
+
 - **Dataset:** [`contribute/datasets.md`](contribute/datasets.md)
 - **Model:** [`contribute/models.md`](contribute/models.md)
 - **Algorithm or software:** [`contribute/algorithms.md`](contribute/algorithms.md)

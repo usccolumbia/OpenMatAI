@@ -1,5 +1,7 @@
 # Contributing a benchmark or challenge
 
+MaterialsAtlas entry points: [Benchmark Competitions](https://materialsatlas.org/competitions?category=benchmarks) for assessments and [Open Problems](https://materialsatlas.org/research/open-problems) for prospective community challenges.
+
 Benchmarks should measure a meaningful scientific capability rather than reward leakage or leaderboard optimization.
 
 ## Required metadata

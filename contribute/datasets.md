@@ -1,5 +1,7 @@
 # Contributing a dataset
 
+MaterialsAtlas entry point: [Open Resources](https://materialsatlas.org/research/open-resources).
+
 Describe datasets well enough for an independent researcher to judge scientific fitness, legal reuse, and reproducibility.
 
 ## Required metadata

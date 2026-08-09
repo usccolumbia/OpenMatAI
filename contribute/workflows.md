@@ -1,5 +1,7 @@
 # Contributing a workflow or pipeline
 
+MaterialsAtlas entry point: [Open Resources](https://materialsatlas.org/research/open-resources).
+
 Workflows connect resources into a reproducible process such as screening, relaxation, phonon calculation, phase-stability analysis, synthesis planning, or inverse design.
 
 ## Required metadata

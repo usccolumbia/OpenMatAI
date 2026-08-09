@@ -1,5 +1,7 @@
 # Contributing a model
 
+MaterialsAtlas entry point: [Open Resources](https://materialsatlas.org/research/open-resources).
+
 Model records should make clear what the model predicts or generates, what data and representations it requires, and where its results are credible.
 
 ## Required metadata
